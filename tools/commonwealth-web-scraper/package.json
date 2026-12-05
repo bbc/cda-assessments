@@ -11,6 +11,6 @@
 	"license": "ISC",
 	"dependencies": {
 		"axios": "^0.27.2",
-		"puppeteer": "^15.5.0"
+		"puppeteer": "^26.0.0"
 	}
 }
